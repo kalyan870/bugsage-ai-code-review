@@ -5,6 +5,8 @@
 <p align="center"><strong>A project concept for reviewing source code and returning specific suggestions about quality, structure, and performance.</strong></p>
 **Live link:** [https://huggingface.co/spaces/saragadamkalyan/bugsage-ai-code-review](https://huggingface.co/spaces/saragadamkalyan/bugsage-ai-code-review)
 
+> **Hosted demo status (checked 24 Dec 2026):** The Hugging Face Space is sleeping due to inactivity. The link may need to be started from the Space page before the interface is available.
+
 ## Intended workflow
 
 ```mermaid

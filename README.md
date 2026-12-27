@@ -1,5 +1,13 @@
 # BugSage — AI Code Review Concept
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://huggingface.co/spaces/saragadamkalyan/bugsage-ai-code-review)
+
+🌐 **Live App:** [https://huggingface.co/spaces/saragadamkalyan/bugsage-ai-code-review](https://huggingface.co/spaces/saragadamkalyan/bugsage-ai-code-review)
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fbugsage-ai-code-review-181717?style=flat-square&logo=github)](https://github.com/kalyan870/bugsage-ai-code-review) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://huggingface.co/spaces/saragadamkalyan/bugsage-ai-code-review)
 
 <p align="center"><strong>A project concept for reviewing source code and returning specific suggestions about quality, structure, and performance.</strong></p>
